@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>CS3XXX: Data Structure and Algorithms</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,400,700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/bss-overrides.css">
+    <link rel="stylesheet" href="assets/css/Articles-Badges-images.css">
+    <link rel="stylesheet" href="assets/css/Bootstrap-DataTables.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/pikaday.min.css">
+    <link rel="stylesheet" href="assets/css/untitled.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar gradient navbar-dark" style="height: 60.4px;background: #083d77;font-family: Roboto, sans-serif;">
+        <div class="container"><a class="navbar-brand logo" href="#" style="font-size: 18px;color: rgb(255,255,255);font-weight: bold;">CSC3321 Home</a><button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navbarNav"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" style="font-size: 16px;">
+                    <li class="nav-item"><a class="nav-link active" href="index.html" style="font-size: 16px;">Schedule</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Assignments</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Project</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Coursera Requirements</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Office Hours</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container" style="text-align: center;margin-top: 100px;font-family: Roboto, sans-serif;">
+        <section style="text-align: center;">
+            <div>
+                <h3 style="font-size: 30.8px;">CSC321: Design &amp; Analysis of Algorithms</h3>
+                <h3 style="margin-top: 10px;font-size: 20.8px;"><strong>Fall 2025</strong></h3>
+            </div>
+        </section>
+    </div>
+    <div class="container" style="text-align: center;background: #ebebd3;margin-top: 40px;padding-top: 12px;padding-bottom: 0px;font-family: Roboto, sans-serif;">
+        <section style="text-align: center;">
+            <div>
+                <h3 style="color: #083d77;font-weight: bold;text-align: left;">Logistics</h3>
+                <ul style="text-align: left;">
+                    <li><strong>Lectures </strong>will take place on Day01/Day02 according to the time schedule outlined in the timetable at Iqbal Block.</li>
+                    <li><strong>Discussion </strong>sections will generally occur at the start of each class.</li>
+                </ul>
+                <p style="text-align: left;">Updated lecture slides, notes, and any code demos will be posted here shortly before/after each lecture. For clarity, lecture category titles will be color-coded as follows: <span style="background-color: rgb(4, 102, 200);">blue</span> for <span style="color: rgb(0, 0, 0);">lectures</span>, <span style="background-color: rgb(255, 128, 0);">yellow</span> for discussion sections (and the final project session), and <span style="background-color: rgb(206, 66, 87);">red</span> for assessments. Please note that the schedule is subject to change as the quarter progresses.</p>
+            </div>
+        </section>
+    </div>
+    <div class="container" style="text-align: center;background: #ebebd3;margin-top: 40px;padding-top: 12px;padding-bottom: 0px;font-family: Roboto, sans-serif;">
+        <section style="text-align: center;">
+            <div>
+                <h3 style="color: #083d77;font-weight: bold;text-align: left;">Prerequisites</h3>
+                <p style="text-align: left;">Students are expected to have the following background:</p>
+                <ul style="text-align: left;">
+                    <li>Data Structures and Algorithms</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    <div class="container" style="text-align: center;background: #ebebd3;margin-top: 40px;padding-top: 12px;padding-bottom: 0px;font-family: Roboto, sans-serif;">
+        <section style="text-align: center;">
+            <div>
+                <h3 style="color: #083d77;font-weight: bold;text-align: left;">Textbook</h3>
+                <p style="text-align: left;"><strong>1.</strong> <strong>Anany V. Levitin</strong>, Introduction to the Design and Analysis of Algorithms (Third Edition), 2012, Pearson Education.<br><strong>2.</strong> <strong>Cormen, Leiserson, Rivest and Stein</strong> (CLRS), Introduction to Algorithms (Third Edition), McGraw Hill.</p>
+            </div>
+        </section>
+    </div>
+    <div class="container" style="text-align: left;margin-top: 50px;padding-right: 0px;padding-left: 0px;font-family: Roboto, sans-serif;">
+        <section style="text-align: left;font-family: Roboto, sans-serif;">
+            <div>
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr style="background: #ebebd3;">
+                                <th style="background: #ebebd3;font-family: Roboto, sans-serif;width: 50px;">Week</th>
+                                <th style="background: #ebebd3;font-family: Roboto, sans-serif;width: 75px;">Date</th>
+                                <th style="background: #ebebd3;width: 275.2px;">Description</th>
+                                <th style="background: #ebebd3;width: 110.1px;">Readings</th>
+                                <th style="background: #ebebd3;width: 150.3px;">Discussion</th>
+                                <th style="background: #ebebd3;width: 120px;">Events</th>
+                                <th style="background: #ebebd3;width: 50.4px;">Deadlines</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center text-sm-center text-md-center text-lg-center text-xxl-center" style="text-align: center;" rowspan="2">W1</td>
+                            </tr>
+                            <tr>
+                                <td>Mon<br>Sep 01</td>
+                                <td>1. Introduction<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td>Ch. 1<div><a href="#" style="margin: auto;color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span><span style="color: rgb(51, 170, 255);">Notes</span><span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-yellow);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#" style="margin: auto;color: var(--bs-primary);"><span style="color: rgb(51, 170, 255);">HW1</span></a><br><strong>out</strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr></tr>
+                            <tr>
+                                <td style="text-align: center;">W2</td>
+                                <td></td>
+                                <td>2. Mathematical Review + Pseudo code<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"><br><br></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W3</td>
+                                <td></td>
+                                <td>3. Asymptotic Analysis<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#" style="margin: auto;color: var(--bs-primary);"><span style="color: rgb(51, 170, 255);">HW2</span></a><br><strong>out</strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);">HW1<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W4</td>
+                                <td></td>
+                                <td>4. Divide &amp; Conquer<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);">Quiz1<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W5</td>
+                                <td></td>
+                                <td>5. Recurrences I<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W6</td>
+                                <td></td>
+                                <td>6. Recurrences II<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#"><span style="color: rgb(51, 170, 255);">HW3</span></a><br><strong>out</strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);">HW2<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W7</td>
+                                <td></td>
+                                <td>7. Brute Force<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#" style="margin: auto;color: var(--bs-primary);"></a></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W8</td>
+                                <td></td>
+                                <td>8. Heaps<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);">Quiz2<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong><br><br></td>
+                                <td style="color: var(--bs-success-text-emphasis);">HW3<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                            </tr>
+                            <tr>
+                                <td colspan="7" style="background: var(--bs-danger);"><strong>W9: Midterm Exam</strong></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W10</td>
+                                <td></td>
+                                <td>9. Greedy Algorithms I<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#" style="margin: auto;color: var(--bs-primary);"><span style="color: rgb(51, 170, 255);">HW4</span></a><br><strong>out</strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W11</td>
+                                <td></td>
+                                <td>10. Greedy Algorithms II<div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W12</td>
+                                <td></td>
+                                <td>11. Dynamic Programming I<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#"><span style="color: rgb(51, 170, 255);">HW5</span></a><br><strong>out</strong><br>Quiz 3<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);">HW4<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W13</td>
+                                <td></td>
+                                <td>12. Dynamic Programming II<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W14</td>
+                                <td></td>
+                                <td>13. Backtracking<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);"><a href="#"><span style="color: rgb(51, 170, 255);">HW6</span></a><br><strong>out</strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W15</td>
+                                <td></td>
+                                <td>14. Branch and Bound<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Practice /</span></a></div>
+                                    <div><a href="#" style="color: var(--bs-orange);"><span style="color: rgb(255, 128, 0);">Solution</span></a></div>
+                                </td>
+                                <td style="color: var(--bs-success-text-emphasis);">Quiz 4&nbsp;<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W16</td>
+                                <td></td>
+                                <td>15. Theory of NP<br>
+                                    <div><a href="#" style="color: var(--bs-primary);"><span style="color: rgb(0, 0, 0);">[</span>Slides<span style="color: rgb(0, 0, 0);">]</span></a></div>
+                                </td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center;">W17</td>
+                                <td></td>
+                                <td>Project Demo's</td>
+                                <td></td>
+                                <td></td>
+                                <td style="color: var(--bs-success-text-emphasis);"></td>
+                                <td style="color: var(--bs-success-text-emphasis);">Project<br><strong><span style="color: rgb(206, 66, 87);">due</span></strong></td>
+                            </tr>
+                            <tr>
+                                <td colspan="7" style="background: var(--bs-danger);"><strong>W18: Final Exam</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.20/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.20/js/dataTables.bootstrap4.min.js"></script>
+    <script src="assets/js/Bootstrap-DataTables-main.js"></script>
+    <script src="assets/js/pikaday.min.js"></script>
+    <script src="assets/js/theme.js"></script>
+</body>
+
+</html>
